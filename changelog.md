@@ -7,8 +7,9 @@
 
 1.0.0
 * 需要手动配置扫描包
+~~~
 @Configuration
 @ComponentScan({ "com.xphsc.datasource" })
 public class DynamicDatasourceConfiguration {
 }
-
+~~~~
